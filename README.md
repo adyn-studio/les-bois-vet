@@ -9,7 +9,7 @@ Built by **Adyn Studio** as a free, no-obligation preview. The practice's curren
 index.html     the whole site (one page, English, US market)
 styles.css     all styles
 app.js         today's hours, the visit request form, small motion
-photos/        practice photographs and free stock photography
+photos/        the practice's own photographs, plus a map image
 fonts/         self-hosted Newsreader + Inter (woff2)
 ```
 
@@ -35,18 +35,16 @@ No prices, reviews, testimonials or claims the practice does not publish.
 
 ## Photography
 
-`clinic-exterior.jpg`, `team-reception.jpg`, `team-technicians.jpg`, `treatment-room.jpg` and
-`treatment-room-2.jpg` are the practice's own photographs from lesboisvet.com. `hero-exam.jpg`,
-`cat-exam.jpg` and `exam-room.jpg` are free-to-use stock photographs from Pexels. The map image
-is drawn from OpenStreetMap tiles (data (c) OpenStreetMap contributors, ODbL).
+Every photograph on the page is the practice's own, from lesboisvet.com: the building on West
+State Street, the reception team, the technicians, and two photographs from the treatment room.
+No stock photography is used, and no image shows anyone who does not work at the practice.
+
+The map image is drawn from OpenStreetMap tiles and credited on the page
+(data (c) OpenStreetMap contributors, ODbL).
 
 ## The request form
 
 Posts to Web3Forms (`api.web3forms.com`), free tier, no server. During the preview it delivers
 to adyn.studio@gmail.com; moving it to the practice's inbox is one access key swap in
-`index.html`. Without JavaScript the form still posts, to Web3Forms' own thank-you page.
-
-## Photography note
-
-Every photograph on the page is the practice's own, from lesboisvet.com. No stock photography.
-The map image is drawn from OpenStreetMap tiles.
+`index.html`, plus one email verification by the practice. Without JavaScript the form still
+posts, to Web3Forms' own thank-you page.
