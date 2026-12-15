@@ -171,6 +171,7 @@
             }
             if (fields) fields.hidden = true;
             if (done) done.hidden = false;
+            if (done && done.scrollIntoView) done.scrollIntoView({ block: "center", behavior: "smooth" });
             form.reset();
           } else {
             status("That did not go through. Please call (208) 343-2539 or email lesboisvh@gmail.com.");
