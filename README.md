@@ -45,3 +45,8 @@ is drawn from OpenStreetMap tiles (data (c) OpenStreetMap contributors, ODbL).
 Posts to Web3Forms (`api.web3forms.com`), free tier, no server. During the preview it delivers
 to adyn.studio@gmail.com; moving it to the practice's inbox is one access key swap in
 `index.html`. Without JavaScript the form still posts, to Web3Forms' own thank-you page.
+
+## Photography note
+
+Every photograph on the page is the practice's own, from lesboisvet.com. No stock photography.
+The map image is drawn from OpenStreetMap tiles.
