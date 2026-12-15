@@ -894,3 +894,8 @@ p:last-child { margin-bottom: 0; }
   .foot__base { flex-direction: column; gap: 8px; }
   .req__points { margin-top: 22px; }
 }
+
+/* designer credit line in the footer */
+.foot__by { display: inline-block; margin-top: 7px; font-size: 1em; letter-spacing: 0.01em; opacity: 0.92; }
+.foot__by a { color: inherit; text-decoration-color: rgba(247, 244, 237, 0.35); }
+.foot__by a:hover { text-decoration-color: currentColor; }
